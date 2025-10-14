@@ -1,0 +1,14 @@
+C:\Users\ванек\source\repos\NewGenProject\NewGenProject\bin\Debug\net8.0\NewGenProject.exe
+C:\Users\ванек\source\repos\NewGenProject\NewGenProject\bin\Debug\net8.0\NewGenProject.deps.json
+C:\Users\ванек\source\repos\NewGenProject\NewGenProject\bin\Debug\net8.0\NewGenProject.runtimeconfig.json
+C:\Users\ванек\source\repos\NewGenProject\NewGenProject\bin\Debug\net8.0\NewGenProject.dll
+C:\Users\ванек\source\repos\NewGenProject\NewGenProject\bin\Debug\net8.0\NewGenProject.pdb
+C:\Users\ванек\source\repos\NewGenProject\NewGenProject\obj\Debug\net8.0\NewGenProject.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ванек\source\repos\NewGenProject\NewGenProject\obj\Debug\net8.0\NewGenProject.AssemblyInfoInputs.cache
+C:\Users\ванек\source\repos\NewGenProject\NewGenProject\obj\Debug\net8.0\NewGenProject.AssemblyInfo.cs
+C:\Users\ванек\source\repos\NewGenProject\NewGenProject\obj\Debug\net8.0\NewGenProject.csproj.CoreCompileInputs.cache
+C:\Users\ванек\source\repos\NewGenProject\NewGenProject\obj\Debug\net8.0\NewGenProject.dll
+C:\Users\ванек\source\repos\NewGenProject\NewGenProject\obj\Debug\net8.0\refint\NewGenProject.dll
+C:\Users\ванек\source\repos\NewGenProject\NewGenProject\obj\Debug\net8.0\NewGenProject.pdb
+C:\Users\ванек\source\repos\NewGenProject\NewGenProject\obj\Debug\net8.0\NewGenProject.genruntimeconfig.cache
+C:\Users\ванек\source\repos\NewGenProject\NewGenProject\obj\Debug\net8.0\ref\NewGenProject.dll

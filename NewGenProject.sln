@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35222.181
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "WBCardGuru.Bot", "WBCardGuru.Bot\WBCardGuru.Bot.csproj", "{B9650A6B-532C-4760-97BB-BE2A4A5EC2DF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B9650A6B-532C-4760-97BB-BE2A4A5EC2DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9650A6B-532C-4760-97BB-BE2A4A5EC2DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9650A6B-532C-4760-97BB-BE2A4A5EC2DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9650A6B-532C-4760-97BB-BE2A4A5EC2DF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DF786F7D-8751-4052-A929-D149B7A2A301}
+	EndGlobalSection
+EndGlobal
